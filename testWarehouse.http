@@ -1,0 +1,28 @@
+### Создаем товар
+POST http://localhost:8080/api/products
+Content-Type: application/json
+
+{
+  "title": "Laptop",
+  "quantity": 10,
+  "price": 50000
+}
+
+### Получить все товары
+GET http://localhost:8080/api/products
+
+### Редактировать товар на складе
+POST http://localhost:8080/api/warehouse/1/income
+Content-Type: application/json
+
+{
+  "amount": 5
+}
+
+### Списать товар
+POST http://localhost:8080/api/warehouse/1/outcome
+Content-Type: application/json
+
+{
+  "amount": 3
+}
